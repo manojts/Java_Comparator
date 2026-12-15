@@ -36,5 +36,17 @@ public class Main {
         });
 
         System.out.println(nums1);
+
+        Integer[] nums2 = {-10, 3, -2, 5, -3, 1};
+        Arrays.sort(nums2, (a, b) -> Math.abs(a) - Math.abs(b));
+        System.out.println(Arrays.toString(nums2));
+
+        String[] words3 = { "banana", "Apple", "apple", "Cherry", "Banana"};
+        Arrays.sort(words3, (a, b) -> a.compareToIgnoreCase(b));
+        System.out.println(Arrays.toString(words3));
+
+        Integer[] nums3 = {23, 41, 12, 35, 22, 11};
+        Arrays.sort(nums3, (a, b) -> a%10 - b%10);
+        System.out.println(Arrays.toString(nums3));     
     }
 }
